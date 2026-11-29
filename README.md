@@ -48,4 +48,4 @@ Tables:
 **Note:** The Java application uses file handling for student records. SQL Server is a separate database component demonstrated through SQL scripts.
 
 ## Author
-Gokulakonda Sneha
+Gokulakonda Sunny
