@@ -1,4 +1,0 @@
-101,G.Sunny,20,Advanced Java,Sunny123@gmail.com
-102,Arun,21,python,arun@gmail.com
-103,Priya,20,Data Science,priya@gmail.com
-104,G.sneha,20,java,Sneha@gmail.com
