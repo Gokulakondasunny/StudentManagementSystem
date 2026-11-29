@@ -1,0 +1,43 @@
+# STUDENT MANAGEMENT SYSTEM
+
+## 1. Project Title
+Student Management System using Java and SQL Server
+
+## 2. Project Objective
+To develop a system that manages student information, including adding, viewing, searching, updating and deleting student records.
+
+## 3. Technologies Used
+- Java
+- SQL Server
+- SQL Server Management Studio 19
+- Notepad
+- Command Prompt
+
+## 4. Database Details
+Database Name: StudentDB
+
+Tables:
+- Students
+- Courses
+
+## 5. Java Features
+- Admin Login
+- Add Student
+- View Students
+- Search Student
+- Update Student
+- Delete Student
+- File Handling
+
+## 6. SQL Features
+- CREATE, INSERT, SELECT, UPDATE and DELETE
+- GROUP BY and HAVING
+- INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN
+- Stored Procedures
+- Views
+- Primary Key
+- CHECK Constraints
+- UNIQUE Constraint
+
+## 7. Conclusion
+The Student Management System helps manage student and course information. It demonstrates Java programming, file handling and SQL database management.
