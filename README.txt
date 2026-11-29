@@ -31,9 +31,7 @@ javac -d bin src\Main.java src\model\Student.java src\service\StudentService.jav
 
 java -cp bin Main
 
-## Login Details
-Username: admin
-Password: admin123
+
 
 ## Database
 Database Name: StudentDB
